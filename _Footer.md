@@ -1,0 +1,1 @@
+JKLang code less while create more!
